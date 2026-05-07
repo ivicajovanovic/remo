@@ -2,6 +2,7 @@ node_modules
 dist
 .DS_Store
 .env
+.superpowers
 
 # Ignore rendered output, but not videos imported into src/.
 out
