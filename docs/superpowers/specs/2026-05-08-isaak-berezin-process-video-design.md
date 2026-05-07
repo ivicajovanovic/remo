@@ -2,6 +2,8 @@
 
 Date: 2026-05-08
 
+> Workflow note: This document is a historical design artifact for the Isaak process video. For current repository workflow rules, follow `AGENTS.md`. Heavy formal specs are not the default for short Remotion video work unless explicitly requested.
+
 ## Purpose
 
 Create a serious first Remotion production piece: a 12-15 second vertical video for Instagram and Twitter/X that positions Isaak Berezin as a designer and systems person who connects business, visuals, technology, production, and execution.

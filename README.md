@@ -4,6 +4,12 @@ This repository is configured as a local Remotion workspace for building, previe
 
 Remotion is installed locally in this repo rather than globally. That is intentional: the project keeps its own exact package versions in `package-lock.json`, and all commands can be run through `npm run ...` or `npx` without depending on global machine state.
 
+## Working Mode
+
+Follow `AGENTS.md` for repository workflow rules.
+
+This repo uses a balanced Remotion production workflow: lightweight brief, short scene/timing outline, fast renderable composition, still-frame checks, draft MP4, and visual iteration from actual output. Heavy subagent-driven development and long formal plans are not the default for short video work.
+
 ## What Is Installed
 
 Core runtime and video tooling:

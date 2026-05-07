@@ -1,5 +1,7 @@
 # Isaak Berezin Process Video Implementation Plan
 
+> Workflow note: This plan is a historical artifact from an overly heavy process. For current work in this repository, follow `AGENTS.md`: use a balanced render-first Remotion workflow. Do not treat this plan as the default operating model for short video projects.
+
 > **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development (recommended) or superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [ ]`) syntax for tracking.
 
 **Goal:** Build a 12-15 second vertical Remotion video called `IsaakProcessVideo` that presents Isaak Berezin through an editorial-brutalist coded process simulation.
